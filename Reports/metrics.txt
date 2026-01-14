@@ -1,0 +1,29 @@
+Auto selected best model :
+MODEL : svm
+F1_Score: 0.9960
+
+ ====================
+MODEL : logistic
+F1_Score : 0.9960
+Confusion Matrix : [[369   1]
+ [  2 373]]
+Accuracy : 0.9960
+Precision : 0.9973
+Recall : 0.9947
+ --------------------
+MODEL : svm
+F1_Score : 0.9960
+Confusion Matrix : [[368   2]
+ [  1 374]]
+Accuracy : 0.9960
+Precision : 0.9947
+Recall : 0.9973
+ --------------------
+MODEL : nb
+F1_Score : 0.9518
+Confusion Matrix : [[332  38]
+ [  0 375]]
+Accuracy : 0.9490
+Precision : 0.9080
+Recall : 1.0000
+ --------------------
